@@ -9,11 +9,11 @@ import printer1 from '../assets/images/imprimante/1.jpeg'
 import printer2 from '../assets/images/imprimante/2.jpeg'
 import accessory1 from '../assets/images/accessoires/1.jpeg'
 import accessory2 from '../assets/images/accessoires/2.jpeg'
-import furniture1 from '../assets/images/meuble/1.jpeg'
-import furniture2 from '../assets/images/meuble/2.jpeg'
-import furniture3 from '../assets/images/meuble/3.jpeg'
-import tablet1 from '../assets/images/tablette/1.jpg'
-import tablet2 from '../assets/images/tablette/2.jpeg'
+import furniture1 from '../assets/images/meuble/images (30).jpeg'
+import furniture2 from '../assets/images/meuble/images (31).jpeg'
+import furniture3 from '../assets/images/meuble/images (32).jpeg'
+import tablet1 from '../assets/images/tablette/5ef3b72b-f24f-4f5f-8bc9-86d25378a773.jpg'
+import tablet2 from '../assets/images/tablette/images (21).jpeg'
 
 export const categories = [
   'Tous',
