@@ -517,8 +517,8 @@ function App() {
 
           <div className="footer-column">
             <h4>Adresse</h4>
-            <p>Kinshasa, République Démocratique du Congo</p>
-            <p>Quartier central, rue de la technologie</p>
+            <p>Lubumbashi, République Démocratique du Congo</p>
+            <p>Centre-ville, Lubumbashi</p>
           </div>
 
           <div className="footer-column">
