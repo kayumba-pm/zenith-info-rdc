@@ -533,6 +533,13 @@ function App() {
             <p>Lun – Sam: 08h00 – 18h00</p>
             <p>Dimanche: Fermé</p>
           </div>
+
+          <div className="footer-column">
+            <h4>Réseaux sociaux</h4>
+            <p><a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a></p>
+            <p><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a></p>
+            <p><a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></p>
+          </div>
         </div>
       </footer>
     </div>
